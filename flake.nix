@@ -4,16 +4,16 @@
 	inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
 	outputs = { self, nixpkgs }: let
-	version = "68.7.0";
+	version = "69.2.0";
 
 	platforms = {
 		"x86_64-linux" = {
 			pkg = "vc-native-linux-x64";
-			hash = "sha512-vg5ENbgZev+tTDaVsvSnzlmfw5x1BoSO67+T2AFw/x6tZlM2EGkssOFDupbEbVRh+wPYxV2fAV4PsxqS+0xdiA==";
+			hash = "sha512-mOsXgOFMk4Tczwc/NlENEMcavzR6SIm5i02RLnsLa7r9vFbGcNJWjZdJgifDIoWp/PxViNnjtpvezsTEz/X+Rg==";
 		};
 		"aarch64-linux" = {
 			pkg = "vc-native-linux-arm64";
-			hash = "sha512-iEeQH1wFVCu3YrcTWTMI7P3gPZ0pPuh/UWN1XywJNCiRPXgOd6StlsRnFWxVdCWFk1hdrE0Udhgz+aAJ3eBtMQ==";
+			hash = "sha512-9EgbypGXv/Sfv1+449ZNyqNJ29nAgAVtAb8vZxf9/ralb/V4VXq+fJP8If/FSvNg3pVLEyHtnRdwqaF30VMbqA==";
 		};
 	};
 
